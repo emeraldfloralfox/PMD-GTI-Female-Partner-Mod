@@ -9,7 +9,7 @@ This mod does not allow you to choose the gender since I couldn't find a way to 
 3. Start playing the game from the beginning.
 
 ### Install Check
-You will know it's working if, right after selecting your partner's species, it gives you a message saying "They look like a female <SPECIES>".
+You will know it's working if, right after selecting your partner's species, it gives you a message saying "They look like a female `<SPECIES>`".
 
 ### Uninstalling
 If you want to uninstall later, just delete the `romfs` folder from your `Mods Location`.
